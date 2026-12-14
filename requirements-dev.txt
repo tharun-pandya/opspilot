@@ -1,0 +1,7 @@
+-r requirements.txt
+# Tests, linting and demo scripts
+pytest==9.2.0
+ruff==0.17.7
+httpx==0.29.0
+requests==2.34.2
+matplotlib==3.11.2
